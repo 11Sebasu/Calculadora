@@ -1,0 +1,140 @@
+body {
+    background-color: #000000;
+    color: #e2e8f0;
+    font-family: 'Segoe Ui', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    }
+    /* Estilo para la caja que envuelve la calculadora */
+    div {
+        background-color: #1a1c28;
+        border: 2px solid #1a1c28;
+        border-radius: 25px;
+        box-shadow: 0 0 15px rgba (255, 0, 127, 0.4);
+        padding: 25px;
+        margin-top: 20px;
+        }
+        /* Estilo para el boton para que parezca gamer */
+        #tituloCalculadora {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@keyframes iluminarBlanco {
+    from {
+        text-shadow: 
+            0 0 4px #ffffff,
+            0 0 12px rgba(255, 255, 255, 0.5),
+            0 0 25px rgba(255, 255, 255, 0.2);
+    }
+    to {
+        text-shadow: 
+            0 0 6px #ffffff,
+            0 0 18px rgba(255, 255, 255, 0.7),
+            0 0 35px rgba(255, 255, 255, 0.4);
+    }
+}
+        button { 
+            background: linear-gradient(180deg, #d90808, #dd1313);
+            border: none;
+            border-radius: 60px;
+            color: white;
+            font-weight: bold;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-family: inherit;
+            /* transition hace que los cambios de color y tamañano sean suaves, no de golpe */
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 10px rgba(121, 40, 202, 0.3);
+            }
+            /* Efecto cuando pasas el mouse por encima del botón */
+            button:hover {
+                /* Invierte la direccion del degradado visualmente cambiando el filtro de color */
+                filter: hue-rotate(45deg);
+                /* Se agranda un poquito */
+                transform: translateY(-2px) scale(1.03);
+                /* Le metemos un brillo neón rosa/morado flotando alrededor */
+                box-shadow: 0 0 20px rgba(225, 0, 127, 0.7), 0 0 40px rgba(121, 40, 202, 0.4);
+                }   
+                button:active {
+                    /* Da la sensacion de que realmente estas hundiendo el botón */
+                    transform: translateY(1px) scale(0.98);
+                    /* El brillo se reduce porque el botón "tocó el fundo" */
+                    box-shadow: 0 2px 5px rgba(255, 0, 127, 0,5);
+                    } 
+                /* Estilo para las cajas de entrada de números y la lista desplegable */
+                input [type="number"], select {
+                    background-color: #11121c;
+                    border: 2px solid #1a1c28;
+                    border-radius: 20px;
+                    color: #e2e8f0;
+                    padding: 8px 12px;
+                    font-size: 14px;
+                    font-family: inherit; /* Hereda la tipografía moderna del body */
+                    outline: none;
+                    transition: border-color 0.2s, box-shadow 0.2s;
+                    }
+                    /* Efecto genial cuando haces click dentro de un cuadro o lista */
+                    input [type="number"]:focus, select:focus {
+                        border-color: #1a1c28;
+                        box-shadow: 0, 0, 8px rgba(255, 0, 127, 0.5);
+                        }
+                        #tituloLatencia {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    
+    /* 🤍 Bloom blanco sutil y elegante (efecto lámpara LED) 🤍 */
+    text-shadow: 
+        0 0 2px #ffffff,       /* Reflejo interno */
+        0 0 10px rgba(255, 255, 255, 0.2), /* Brillo medio suave */
+        0 0 10px rgba(255, 255, 255, 0.1); /* Difuminación de fondo */
+        
+    animation: iluminarBlanco 1s ease-in-out infinite alternate;
+}
+
+@keyframes iluminarBlanco {
+    from {
+        text-shadow: 
+            0 0 2px #ffffff,
+            0 0 10px rgba(255, 255, 255, 0.2),
+            0 0 10px rgba(255, 255, 255, 0.1);
+            animation: iluminarBlanco 1s ease-in-out infinite alternate;
+    }
+    to {
+        text-shadow: 
+            0 0 2px #ffffff,
+            0 0 10px rgba(255, 255, 255, 0.2),
+            0 0 10px rgba(255, 255, 255, 0.1);
+            animation: iluminarBlanco 1s ease-in-out infinite alternate;
+    }
+}
+h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 2px #ffffff, 0 0 10px rgba(255, 255, 255, 0.2), 0 0 10px rgba(255, 255, 255, 0.1);
+        animation: iluminarBlanco 1s ease-in-out infinite alternate;
+        }
+        .logo-esquina {
+            position: fixed; /* Esto fija la imagen en la pantalla */
+            top: 60px; /* Distancia desde arriba */
+            left: 450px; /* Distancia desde la izquierda */
+            width: 100px; /* Ajusta el tamaño según necesites */
+            z-index: 1000; /* Asegura que la imagen esté por encima de todo */
+            }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora Simple</title>
+    </head>
+    <body>
+        <img src="img/asa.png" alt="Asa Mitaka" class="logo-esquina">
+        <h1 id="tituloCalculadora">CALCULADORA PARA PC</h1>
+    <div>
+        <h2 id="tituloLatencia">Latencia de tu Monitor (hz a ms)</h2>
+        <label>Coloca los Hz de tu Monitor:</label>
+        <input type="number" id="hzInput"   value="600">
+        <button onclick="calcularLatencia()">Calcular Latencia</button>
+        <p id="hzResultado">Cada FPS tarda: <strong>-- ms</strong></p>
+        </div>
+        <div>
+            <h2 id="titulomedidor">El Medidor de Cuantas horas Pierdes Jugando</h2>
+            <label>Elige tu juego actual:</label>
+            <select id="juegoSelect">
+                <option value="Counter-Strike 2">Counter-Strike 2 </option>
+                <option value="Roblox">Roblox</option>
+                <option value="Fortnite">Fortnite</option>
+                <option value="Valorant">Valorant</option>
+                <option value="War Thunder">War Thunder</option>
+                <option value="Minecraft">Minecraft</option>
+                <option value="Left 4 dead 2">Left 4 dead 2</option>
+                <option value="Undertale">Undertale</option>
+                <option value="GTA V">GTA V</option>
+                <option value="Geometry Dash">Geometry Dash</option>
+                <option value="Zenless Zone Zero">Zenless Zone Zero</option>
+                <option value="Terraria">Terraria</option>
+                </select>
+                <br><br>
+                <label>¿Cuántas horas juegas a la semana?</label>
+                <input type="number" id="horasInput" value="10">
+                 <button onclick="calcularVicio()">Calcular Mi Vicio</button>
+                <p id="vicioResultado">Dale al botón para calcular tu vicio </p>
+                </div>
+<script src="script.js">
+</script>
+</body>
+</html>
